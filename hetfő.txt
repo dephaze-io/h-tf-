@@ -1,0 +1,448 @@
+15:14:04 Paper account ...da974b | NAV 100065.70 | existing holdings ADBE,AXP,MA,MDT,PLTR,PNC
+15:14:05 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:14:36 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:15:08 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:15:39 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:16:10 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:16:41 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:17:12 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:17:43 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:18:15 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:18:46 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:19:17 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:19:48 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:20:19 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:20:50 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:21:21 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:21:53 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:22:24 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:22:55 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:23:26 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:23:57 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:24:28 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:25:00 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:25:31 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:26:02 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:26:33 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:27:04 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:27:35 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:28:06 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:28:38 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:29:09 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:29:40 Waiting for regular market open: 2026-12-21T15:30:00+01:00
+15:30:23 NAV 100063.15 | cash 33384.74 | positions 6 | fresh bars 0/8
+15:31:17 NAV 100200.34 | cash 33384.74 | positions 6 | fresh bars 7/8
+15:32:18 NAV 100177.12 | cash 33384.74 | positions 6 | fresh bars 7/8
+15:33:18 NAV 100244.49 | cash 33384.74 | positions 6 | fresh bars 7/8
+15:34:18 NAV 100154.57 | cash 33384.74 | positions 6 | fresh bars 7/8
+15:35:19 NAV 100244.13 | cash 33384.74 | positions 6 | fresh bars 6/8
+15:36:16 NAV 100308.79 | cash 33384.74 | positions 6 | fresh bars 6/8
+15:37:17 NAV 100273.12 | cash 33384.74 | positions 6 | fresh bars 8/8
+15:38:17 NAV 100376.61 | cash 33384.74 | positions 6 | fresh bars 7/8
+15:39:17 NAV 100237.45 | cash 33384.74 | positions 6 | fresh bars 8/8
+15:40:18 NAV 100209.54 | cash 33384.74 | positions 6 | fresh bars 7/8
+15:41:19 NAV 100188.06 | cash 33384.74 | positions 6 | fresh bars 8/8
+15:42:19 NAV 100194.71 | cash 33384.74 | positions 6 | fresh bars 7/8
+15:43:19 NAV 100133.13 | cash 33384.74 | positions 6 | fresh bars 6/8
+15:44:22 SIGNAL PLTR sell K=1.1353 Z=0.0634 A=2.2110% T=12m
+15:44:22 PAPER PLTR sell pending_new DPI001-a648fe84620356132f4c9763edcacf5112a04355 ack_monotonic_s=0.406000
+15:44:22 NAV 100105.18 | cash 33384.74 | positions 6 | fresh bars 7/8
+15:45:17 FILLED PLTR sell qty=56.849984613 price=209.71 signal_close=209.9 ack_s=0.414807 sent_to_fill_s=None broker_s=2.99732 adverse_bps=9.05192949023359 id=DPI001-a648fe84620356132f4c9763edcacf5112a04355
+15:45:21 NAV 100107.89 | cash 45306.75 | positions 5 | fresh bars 6/8
+15:46:18 NAV 100068.88 | cash 45306.75 | positions 5 | fresh bars 8/8
+15:47:19 NAV 100126.97 | cash 45306.75 | positions 5 | fresh bars 8/8
+15:48:19 NAV 100169.77 | cash 45306.75 | positions 5 | fresh bars 6/8
+15:49:19 NAV 100202.47 | cash 45306.75 | positions 5 | fresh bars 7/8
+15:50:17 NAV 100128.13 | cash 45306.75 | positions 5 | fresh bars 7/8
+15:51:17 NAV 100160.06 | cash 45306.75 | positions 5 | fresh bars 7/8
+15:52:18 NAV 100110.30 | cash 45306.75 | positions 5 | fresh bars 7/8
+15:53:18 NAV 100132.86 | cash 45306.75 | positions 5 | fresh bars 7/8
+15:54:18 NAV 100079.45 | cash 45306.75 | positions 5 | fresh bars 7/8
+15:55:19 NAV 100033.64 | cash 45306.75 | positions 5 | fresh bars 7/8
+15:56:19 NAV 100005.65 | cash 45306.75 | positions 5 | fresh bars 8/8
+15:57:16 NAV 99993.01 | cash 45306.75 | positions 5 | fresh bars 6/8
+15:58:19 SIGNAL PLTR buy K=2.4556 Z=0.4212 A=1.1473% T=9m
+15:58:20 PAPER PLTR buy pending_new DPI001-94521a2b0be6f4a15fd170e7ea9d73ec84e37661 ack_monotonic_s=0.516000
+15:58:20 NAV 99983.31 | cash 45306.75 | positions 5 | fresh bars 7/8
+15:59:15 FILLED PLTR buy qty=53.991648267 price=208.34 signal_close=208.29 ack_s=0.508807 sent_to_fill_s=None broker_s=1.05614 adverse_bps=2.4004993038562183 id=DPI001-94521a2b0be6f4a15fd170e7ea9d73ec84e37661
+15:59:17 NAV 100035.92 | cash 34058.13 | positions 6 | fresh bars 7/8
+16:00:19 NAV 99973.53 | cash 34058.13 | positions 6 | fresh bars 6/8
+16:01:17 NAV 99999.86 | cash 34058.13 | positions 6 | fresh bars 7/8
+16:02:18 NAV 100013.84 | cash 34058.13 | positions 6 | fresh bars 6/8
+16:03:18 NAV 99984.24 | cash 34058.13 | positions 6 | fresh bars 6/8
+16:04:18 NAV 99898.51 | cash 34058.13 | positions 6 | fresh bars 7/8
+16:05:19 NAV 99881.57 | cash 34058.13 | positions 6 | fresh bars 7/8
+16:06:16 NAV 99834.70 | cash 34058.13 | positions 6 | fresh bars 8/8
+16:07:17 NAV 99854.27 | cash 34058.13 | positions 6 | fresh bars 7/8
+16:08:17 NAV 99850.85 | cash 34058.13 | positions 6 | fresh bars 5/8
+16:09:17 NAV 99846.29 | cash 34058.13 | positions 6 | fresh bars 7/8
+16:10:18 NAV 99784.99 | cash 34058.13 | positions 6 | fresh bars 6/8
+16:11:18 NAV 99800.64 | cash 34058.13 | positions 6 | fresh bars 8/8
+16:12:18 NAV 99772.98 | cash 34058.13 | positions 6 | fresh bars 6/8
+16:13:19 NAV 99788.99 | cash 34058.13 | positions 6 | fresh bars 7/8
+16:14:19 NAV 99847.45 | cash 34058.13 | positions 6 | fresh bars 7/8
+16:15:20 NAV 99912.47 | cash 34058.13 | positions 6 | fresh bars 8/8
+16:16:20 SIGNAL ADBE sell K=2.0631 Z=0.3471 A=0.6423% T=8m
+16:16:20 PAPER ADBE sell pending_new DPI001-21e4809cbfe8734a16108426dfcea5803acc0c30 ack_monotonic_s=0.469000
+16:16:20 NAV 99902.02 | cash 34058.13 | positions 6 | fresh bars 8/8
+16:17:15 FILLED ADBE sell qty=54.926860025 price=204.768543 signal_close=204.91 ack_s=0.468296 sent_to_fill_s=None broker_s=1.952179 adverse_bps=6.903372212191394 id=DPI001-21e4809cbfe8734a16108426dfcea5803acc0c30
+16:17:18 NAV 99910.63 | cash 45305.42 | positions 5 | fresh bars 7/8
+16:18:18 NAV 99957.96 | cash 45305.42 | positions 5 | fresh bars 7/8
+16:19:18 NAV 99903.94 | cash 45305.42 | positions 5 | fresh bars 8/8
+16:20:19 NAV 99898.67 | cash 45305.42 | positions 5 | fresh bars 5/8
+16:21:19 NAV 99834.56 | cash 45305.42 | positions 5 | fresh bars 8/8
+16:22:16 NAV 99880.71 | cash 45305.42 | positions 5 | fresh bars 7/8
+16:23:16 NAV 99872.83 | cash 45305.42 | positions 5 | fresh bars 7/8
+16:24:17 NAV 99858.65 | cash 45305.42 | positions 5 | fresh bars 7/8
+16:25:17 NAV 99853.78 | cash 45305.42 | positions 5 | fresh bars 7/8
+16:26:18 NAV 99854.89 | cash 45305.42 | positions 5 | fresh bars 6/8
+16:27:18 NAV 99842.76 | cash 45305.42 | positions 5 | fresh bars 6/8
+16:28:18 NAV 99861.60 | cash 45305.42 | positions 5 | fresh bars 7/8
+16:29:18 NAV 99838.17 | cash 45305.42 | positions 5 | fresh bars 7/8
+16:30:19 NAV 99858.76 | cash 45305.42 | positions 5 | fresh bars 7/8
+16:31:16 NAV 99810.09 | cash 45305.42 | positions 5 | fresh bars 8/8
+16:32:19 SIGNAL ADBE buy K=3.9126 Z=0.5929 A=0.6485% T=11m
+16:32:20 PAPER ADBE buy pending_new DPI001-ba63b649c0e93209344d7581d58aecc95c2ef441 ack_monotonic_s=0.453000
+16:32:20 NAV 99835.84 | cash 45305.42 | positions 5 | fresh bars 8/8
+16:33:15 FILLED ADBE buy qty=54.994760808 price=204.23 signal_close=204.24 ack_s=0.451238 sent_to_fill_s=None broker_s=0.692335 adverse_bps=-0.4896200548387686 id=DPI001-ba63b649c0e93209344d7581d58aecc95c2ef441
+16:33:17 NAV 99839.61 | cash 34073.84 | positions 6 | fresh bars 6/8
+16:34:17 NAV 99850.13 | cash 34073.84 | positions 6 | fresh bars 8/8
+16:35:19 NAV 99808.79 | cash 34073.84 | positions 6 | fresh bars 7/8
+16:36:19 NAV 99843.93 | cash 34073.84 | positions 6 | fresh bars 8/8
+16:37:19 NAV 99848.41 | cash 34073.84 | positions 6 | fresh bars 7/8
+16:38:19 NAV 99856.08 | cash 34073.84 | positions 6 | fresh bars 6/8
+16:39:16 NAV 99879.53 | cash 34073.84 | positions 6 | fresh bars 8/8
+16:40:17 NAV 99845.01 | cash 34073.84 | positions 6 | fresh bars 7/8
+16:41:17 NAV 99815.65 | cash 34073.84 | positions 6 | fresh bars 7/8
+16:42:18 NAV 99831.71 | cash 34073.84 | positions 6 | fresh bars 6/8
+16:43:18 NAV 99903.63 | cash 34073.84 | positions 6 | fresh bars 8/8
+16:44:18 NAV 99898.54 | cash 34073.84 | positions 6 | fresh bars 8/8
+16:45:19 NAV 99956.29 | cash 34073.84 | positions 6 | fresh bars 6/8
+16:46:19 NAV 99955.95 | cash 34073.84 | positions 6 | fresh bars 8/8
+16:47:18 NETWORK RETRY 5s: <urlopen error [WinError 10060] A kapcsolódási kísérlet nem sikerült, mert a kapcsolódó partner nem válaszolt a megadott időn belül, vagy a létrehozott kapcsolatban hiba történt, mert a kapcsolódó partner nem volt képes válaszolni>
+16:47:24 Paper account ...da974b | NAV 99966.89 | existing holdings ADBE,AXP,MA,MDT,PLTR,PNC
+16:47:27 NAV 99958.00 | cash 34073.84 | positions 6 | fresh bars 8/8
+16:48:17 NAV 99973.32 | cash 34073.84 | positions 6 | fresh bars 7/8
+16:49:17 NAV 99972.68 | cash 34073.84 | positions 6 | fresh bars 6/8
+16:50:19 NAV 99984.45 | cash 34073.84 | positions 6 | fresh bars 8/8
+16:51:19 NAV 99995.21 | cash 34073.84 | positions 6 | fresh bars 6/8
+16:52:16 NAV 99965.63 | cash 34073.84 | positions 6 | fresh bars 5/8
+16:53:17 NAV 100005.89 | cash 34073.84 | positions 6 | fresh bars 7/8
+16:54:17 NAV 100007.53 | cash 34073.84 | positions 6 | fresh bars 8/8
+16:55:17 NAV 100036.49 | cash 34073.84 | positions 6 | fresh bars 6/8
+16:56:18 NAV 100039.86 | cash 34073.84 | positions 6 | fresh bars 7/8
+16:57:18 NAV 100030.72 | cash 34073.84 | positions 6 | fresh bars 5/8
+16:58:19 NAV 100028.02 | cash 34073.84 | positions 6 | fresh bars 8/8
+16:59:19 NAV 100037.08 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:00:20 NAV 99989.42 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:01:18 NAV 99988.75 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:02:18 NAV 99993.13 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:03:19 NAV 100034.06 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:04:16 NAV 100030.12 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:05:18 NAV 100017.50 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:06:18 NAV 99999.07 | cash 34073.84 | positions 6 | fresh bars 4/8
+17:07:19 NAV 99974.57 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:08:19 NAV 99982.53 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:09:17 NAV 99953.14 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:10:17 NAV 99959.48 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:11:18 NAV 99943.53 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:12:18 NAV 99985.72 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:13:19 NAV 100001.78 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:14:19 NAV 99972.42 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:15:20 NAV 99957.75 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:16:17 NAV 99930.70 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:17:18 NAV 99920.50 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:18:18 NAV 99893.14 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:19:19 NAV 99891.67 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:20:19 NAV 99891.66 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:21:16 NAV 99915.83 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:22:17 NAV 99916.62 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:23:17 NAV 99913.98 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:24:18 NAV 99907.03 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:25:18 NAV 99914.50 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:26:19 NAV 99944.17 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:27:19 NAV 99967.55 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:28:16 NAV 99974.30 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:29:17 NAV 99988.16 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:30:18 NAV 99975.33 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:31:19 NAV 99957.68 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:32:19 NAV 99970.99 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:33:16 NAV 99945.12 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:34:17 NAV 99955.77 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:35:18 NAV 99951.88 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:36:18 NAV 99929.81 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:37:18 NAV 99927.99 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:38:19 NAV 99934.05 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:39:19 NAV 99921.23 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:40:20 NAV 99904.96 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:41:17 NAV 99892.44 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:42:17 NAV 99884.18 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:43:17 NAV 99848.85 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:44:17 NAV 99831.58 | cash 34073.84 | positions 6 | fresh bars 5/8
+17:45:18 NAV 99818.10 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:46:18 NAV 99821.79 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:47:18 NAV 99826.85 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:48:19 NAV 99792.86 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:49:19 NAV 99812.24 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:50:20 NAV 99780.45 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:51:17 NAV 99795.40 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:52:17 NAV 99808.38 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:53:17 NAV 99802.61 | cash 34073.84 | positions 6 | fresh bars 6/8
+17:54:17 NAV 99794.01 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:55:18 NAV 99809.45 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:56:18 NAV 99803.78 | cash 34073.84 | positions 6 | fresh bars 7/8
+17:57:18 NAV 99806.09 | cash 34073.84 | positions 6 | fresh bars 8/8
+17:58:18 NAV 99810.81 | cash 34073.84 | positions 6 | fresh bars 5/8
+17:59:18 NAV 99828.41 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:00:21 NAV 99821.48 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:01:18 NAV 99828.84 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:02:18 NAV 99833.89 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:03:20 NAV 99809.67 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:04:17 NAV 99853.85 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:05:18 NAV 99834.00 | cash 34073.84 | positions 6 | fresh bars 5/8
+18:06:18 NAV 99838.03 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:07:19 NAV 99832.51 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:08:19 NAV 99831.92 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:09:16 NAV 99851.22 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:10:17 NAV 99827.27 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:11:17 NAV 99850.55 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:12:18 NAV 99861.53 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:13:18 NAV 99870.91 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:14:17 NAV 99868.54 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:15:19 NAV 99883.67 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:16:17 NAV 99876.39 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:17:17 NAV 99873.52 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:18:17 NAV 99905.83 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:19:18 NAV 99868.16 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:20:18 NAV 99854.76 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:21:17 NAV 99870.22 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:22:17 NAV 99894.27 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:23:17 NAV 99918.75 | cash 34073.84 | positions 6 | fresh bars 5/8
+18:24:17 NAV 99909.92 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:25:17 NAV 99895.82 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:26:18 NAV 99900.69 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:27:19 NAV 99891.07 | cash 34073.84 | positions 6 | fresh bars 5/8
+18:28:19 NAV 99911.99 | cash 34073.84 | positions 6 | fresh bars 5/8
+18:29:18 NAV 99902.37 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:30:20 NAV 99888.46 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:31:16 NAV 99909.56 | cash 34073.84 | positions 6 | fresh bars 5/8
+18:32:18 NAV 99919.95 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:33:18 NAV 99897.03 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:34:19 NAV 99914.40 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:35:19 NAV 99896.72 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:36:17 NAV 99913.50 | cash 34073.84 | positions 6 | fresh bars 4/8
+18:37:17 NAV 99931.54 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:38:17 NAV 99971.86 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:39:17 NAV 99973.71 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:40:18 NAV 99987.63 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:41:18 NAV 99986.79 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:42:18 NAV 99987.75 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:43:19 NAV 99984.57 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:44:19 NAV 99982.57 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:45:19 NAV 99975.05 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:46:16 NAV 100005.71 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:47:17 NAV 100006.44 | cash 34073.84 | positions 6 | fresh bars 6/8
+18:48:17 NAV 100032.76 | cash 34073.84 | positions 6 | fresh bars 7/8
+18:49:17 NAV 100018.87 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:50:21 SIGNAL PLTR sell K=4.2441 Z=0.6186 A=0.5646% T=17m
+18:50:22 PAPER PLTR sell pending_new DPI001-6ac7c01cc3738a32c15cdec1168f8996fb4b28be ack_monotonic_s=0.407000
+18:50:22 NAV 100006.01 | cash 34073.84 | positions 6 | fresh bars 8/8
+18:51:18 FILLED PLTR sell qty=53.991648267 price=208.95 signal_close=209.005 ack_s=0.407064 sent_to_fill_s=None broker_s=0.861221 adverse_bps=2.631515992440603 id=DPI001-6ac7c01cc3738a32c15cdec1168f8996fb4b28be
+18:51:20 NAV 100010.87 | cash 45355.39 | positions 5 | fresh bars 8/8
+18:52:17 NAV 99999.38 | cash 45355.39 | positions 5 | fresh bars 6/8
+18:53:17 NAV 99989.91 | cash 45355.39 | positions 5 | fresh bars 7/8
+18:54:17 NAV 99990.94 | cash 45355.39 | positions 5 | fresh bars 8/8
+18:55:17 NAV 99992.88 | cash 45355.39 | positions 5 | fresh bars 6/8
+18:56:17 NAV 99990.75 | cash 45355.39 | positions 5 | fresh bars 8/8
+18:57:17 NAV 100010.50 | cash 45355.39 | positions 5 | fresh bars 6/8
+18:58:18 NAV 100012.41 | cash 45355.39 | positions 5 | fresh bars 7/8
+18:59:19 NAV 100011.68 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:00:20 NAV 100013.44 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:01:17 NAV 100015.69 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:02:18 NAV 99999.37 | cash 45355.39 | positions 5 | fresh bars 5/8
+19:03:18 NAV 99998.71 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:04:19 NAV 100005.96 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:05:19 NAV 99990.28 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:06:17 NAV 99980.63 | cash 45355.39 | positions 5 | fresh bars 5/8
+19:07:18 NAV 99980.00 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:08:16 NAV 99969.79 | cash 45355.39 | positions 5 | fresh bars 8/8
+19:09:16 NAV 99943.75 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:10:17 NAV 99939.20 | cash 45355.39 | positions 5 | fresh bars 5/8
+19:11:17 NAV 99941.40 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:12:17 NAV 99956.22 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:13:19 NAV 99966.77 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:14:19 NAV 99965.18 | cash 45355.39 | positions 5 | fresh bars 8/8
+19:15:20 NAV 99971.63 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:16:17 NAV 99961.04 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:17:18 NAV 99969.89 | cash 45355.39 | positions 5 | fresh bars 8/8
+19:18:19 NAV 99958.66 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:19:19 NAV 99930.56 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:20:20 NAV 99908.47 | cash 45355.39 | positions 5 | fresh bars 8/8
+19:21:16 NAV 99913.64 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:22:17 NAV 99915.86 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:23:17 NAV 99923.30 | cash 45355.39 | positions 5 | fresh bars 8/8
+19:24:17 NAV 99938.36 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:25:18 NAV 99948.93 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:26:18 NAV 99955.41 | cash 45355.39 | positions 5 | fresh bars 8/8
+19:27:18 NAV 99947.62 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:28:19 NAV 99946.89 | cash 45355.39 | positions 5 | fresh bars 5/8
+19:29:19 NAV 99961.16 | cash 45355.39 | positions 5 | fresh bars 4/8
+19:30:22 NAV 99954.77 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:31:19 NAV 99953.22 | cash 45355.39 | positions 5 | fresh bars 4/8
+19:32:19 NAV 99950.94 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:33:17 NAV 99958.14 | cash 45355.39 | positions 5 | fresh bars 5/8
+19:34:18 NAV 99946.11 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:35:19 NAV 99950.99 | cash 45355.39 | positions 5 | fresh bars 8/8
+19:36:19 NAV 99951.33 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:37:17 NAV 99973.77 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:38:17 NAV 99967.22 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:39:17 NAV 99972.05 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:40:18 NAV 99979.23 | cash 45355.39 | positions 5 | fresh bars 4/8
+19:41:18 NAV 99988.49 | cash 45355.39 | positions 5 | fresh bars 8/8
+19:42:18 NAV 99997.38 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:43:19 NAV 100005.39 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:44:20 NAV 99997.15 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:45:17 NAV 100008.29 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:46:19 NAV 99999.84 | cash 45355.39 | positions 5 | fresh bars 5/8
+19:47:20 NAV 100003.18 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:48:17 NAV 100005.13 | cash 45355.39 | positions 5 | fresh bars 8/8
+19:49:17 NAV 100009.25 | cash 45355.39 | positions 5 | fresh bars 5/8
+19:50:18 NAV 100002.39 | cash 45355.39 | positions 5 | fresh bars 8/8
+19:51:18 NAV 100003.27 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:52:18 NAV 100006.11 | cash 45355.39 | positions 5 | fresh bars 5/8
+19:53:19 NAV 100004.06 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:54:17 NAV 100011.26 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:55:17 NAV 100017.87 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:56:17 NAV 100013.42 | cash 45355.39 | positions 5 | fresh bars 5/8
+19:57:18 NAV 100014.44 | cash 45355.39 | positions 5 | fresh bars 7/8
+19:58:18 NAV 100004.39 | cash 45355.39 | positions 5 | fresh bars 6/8
+19:59:20 NAV 99997.02 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:00:18 NAV 99974.46 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:01:18 NAV 99970.34 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:02:18 NAV 99968.52 | cash 45355.39 | positions 5 | fresh bars 5/8
+20:03:19 NAV 99960.07 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:04:19 NAV 99959.86 | cash 45355.39 | positions 5 | fresh bars 5/8
+20:05:20 NAV 99953.71 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:06:17 NAV 99947.09 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:07:17 NAV 99953.83 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:08:17 NAV 99963.93 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:09:18 NAV 99975.71 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:10:18 NAV 99970.31 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:11:18 NAV 99973.64 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:12:19 NAV 100000.06 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:13:19 NAV 99999.35 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:14:17 NAV 99992.37 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:15:18 NAV 99975.97 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:16:18 NAV 99977.43 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:17:18 NAV 99966.15 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:18:18 NAV 99981.89 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:19:19 NAV 99984.41 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:20:20 NAV 99975.35 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:21:17 NAV 99973.20 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:22:17 NAV 99979.27 | cash 45355.39 | positions 5 | fresh bars 5/8
+20:23:17 NAV 99974.42 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:24:18 NAV 99976.39 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:25:18 NAV 99980.26 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:26:19 NAV 99987.26 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:27:19 NAV 99993.45 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:28:19 NAV 100001.31 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:29:17 NAV 99982.17 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:30:17 NAV 99999.02 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:31:18 NAV 99999.86 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:32:18 NAV 99990.83 | cash 45355.39 | positions 5 | fresh bars 5/8
+20:33:18 NAV 99997.06 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:34:18 NAV 100002.05 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:35:19 NAV 100015.26 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:36:20 NAV 99995.36 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:37:17 NAV 99997.68 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:38:17 NAV 100013.69 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:39:18 NAV 100032.26 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:40:19 NAV 100018.84 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:41:20 NAV 100000.87 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:42:16 NAV 99992.92 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:43:17 NAV 99979.94 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:44:17 NAV 99989.56 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:45:18 NAV 99975.84 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:46:18 NAV 99970.13 | cash 45355.39 | positions 5 | fresh bars 5/8
+20:47:18 NAV 99982.24 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:48:19 NAV 99965.41 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:49:19 NAV 99927.29 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:50:20 NAV 99914.40 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:51:17 NAV 99901.96 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:52:17 NAV 99890.09 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:53:17 NAV 99876.51 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:54:18 NAV 99877.62 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:55:18 NAV 99874.43 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:56:18 NAV 99866.01 | cash 45355.39 | positions 5 | fresh bars 8/8
+20:57:20 NAV 99872.15 | cash 45355.39 | positions 5 | fresh bars 6/8
+20:58:17 NAV 99886.13 | cash 45355.39 | positions 5 | fresh bars 7/8
+20:59:17 NAV 99899.86 | cash 45355.39 | positions 5 | fresh bars 7/8
+21:00:18 NAV 99910.67 | cash 45355.39 | positions 5 | fresh bars 8/8
+21:01:19 NAV 99909.33 | cash 45355.39 | positions 5 | fresh bars 8/8
+21:02:19 NAV 99922.51 | cash 45355.39 | positions 5 | fresh bars 5/8
+21:03:17 NAV 99912.62 | cash 45355.39 | positions 5 | fresh bars 7/8
+21:04:17 NAV 99919.33 | cash 45355.39 | positions 5 | fresh bars 7/8
+21:05:18 NAV 99913.45 | cash 45355.39 | positions 5 | fresh bars 7/8
+21:06:18 NAV 99915.20 | cash 45355.39 | positions 5 | fresh bars 7/8
+21:07:18 NAV 99901.80 | cash 45355.39 | positions 5 | fresh bars 8/8
+21:08:19 NAV 99906.24 | cash 45355.39 | positions 5 | fresh bars 8/8
+21:09:19 NAV 99897.49 | cash 45355.39 | positions 5 | fresh bars 8/8
+21:10:19 NAV 99909.49 | cash 45355.39 | positions 5 | fresh bars 7/8
+21:11:16 NAV 99929.92 | cash 45355.39 | positions 5 | fresh bars 8/8
+21:12:17 NAV 99931.93 | cash 45355.39 | positions 5 | fresh bars 8/8
+21:13:17 NAV 99943.93 | cash 45355.39 | positions 5 | fresh bars 8/8
+21:14:17 NAV 99938.95 | cash 45355.39 | positions 5 | fresh bars 6/8
+21:15:18 NAV 99922.58 | cash 45355.39 | positions 5 | fresh bars 7/8
+21:16:19 NAV 99919.10 | cash 45355.39 | positions 5 | fresh bars 8/8
+21:17:21 SIGNAL ADBE sell K=2.6731 Z=0.4555 A=0.5483% T=22m
+21:17:22 PAPER ADBE sell pending_new DPI001-7c3ed12cc802468ad9c982d4ca36f50228b7a669 ack_monotonic_s=0.406000
+21:17:22 NAV 99915.90 | cash 45355.39 | positions 5 | fresh bars 8/8
+21:18:17 FILLED ADBE sell qty=54.994760808 price=202.45 signal_close=202.49 ack_s=0.416452 sent_to_fill_s=0.386846 broker_s=4.584216 adverse_bps=1.975406192898932 id=DPI001-7c3ed12cc802468ad9c982d4ca36f50228b7a669
+21:18:19 NAV 99899.94 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:19:20 NAV 99893.30 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:20:17 NAV 99881.30 | cash 56489.08 | positions 4 | fresh bars 7/8
+21:21:18 NAV 99887.55 | cash 56489.08 | positions 4 | fresh bars 7/8
+21:22:18 NAV 99904.22 | cash 56489.08 | positions 4 | fresh bars 7/8
+21:23:18 NAV 99914.44 | cash 56489.08 | positions 4 | fresh bars 7/8
+21:24:18 NAV 99896.38 | cash 56489.08 | positions 4 | fresh bars 7/8
+21:25:19 NAV 99911.02 | cash 56489.08 | positions 4 | fresh bars 7/8
+21:26:19 NAV 99914.36 | cash 56489.08 | positions 4 | fresh bars 6/8
+21:27:19 NAV 99910.35 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:28:19 NAV 99908.33 | cash 56489.08 | positions 4 | fresh bars 6/8
+21:29:17 NAV 99906.47 | cash 56489.08 | positions 4 | fresh bars 7/8
+21:30:20 NAV 99913.20 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:31:17 NAV 99911.44 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:32:17 NAV 99914.98 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:33:19 NAV 99919.08 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:34:19 NAV 99936.41 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:35:17 NAV 99944.71 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:36:18 NAV 99946.41 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:37:18 NAV 99944.65 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:38:18 NAV 99926.97 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:39:19 NAV 99931.18 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:40:20 NAV 99931.17 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:41:17 NAV 99941.16 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:42:17 NAV 99944.46 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:43:17 NAV 99943.31 | cash 56489.08 | positions 4 | fresh bars 7/8
+21:44:17 NAV 99951.71 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:45:20 NAV 99947.62 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:46:16 NAV 99937.08 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:47:18 NAV 99956.11 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:48:18 NAV 99951.76 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:49:18 NAV 99950.89 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:50:20 NAV 99956.68 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:51:20 SIGNAL SHOP buy K=5.4543 Z=0.6901 A=0.6965% T=22m
+21:51:20 PAPER SHOP buy pending_new DPI001-8b274e0e0d7503e33c615448ffc0b3e2607f82c5 ack_monotonic_s=0.406000
+21:51:20 NAV 99956.39 | cash 56489.08 | positions 4 | fresh bars 8/8
+21:52:16 FILLED SHOP buy qty=65.164406583 price=172.56 signal_close=172.69 ack_s=0.411339 sent_to_fill_s=None broker_s=2.234771 adverse_bps=-7.5279402397354644 id=DPI001-8b274e0e0d7503e33c615448ffc0b3e2607f82c5
+21:52:18 NAV 99967.58 | cash 45244.31 | positions 5 | fresh bars 8/8
+21:53:18 NAV 99953.17 | cash 45244.31 | positions 5 | fresh bars 8/8
+21:54:21 SIGNAL PLTR buy K=1.7836 Z=0.2815 A=0.8187% T=22m
+21:54:21 PAPER PLTR buy pending_new DPI001-2e3942ce8a19a2af45a04cf393378f7a3bd77ef4 ack_monotonic_s=0.390000
+21:54:21 NAV 99957.32 | cash 45244.31 | positions 5 | fresh bars 8/8
+21:55:17 FILLED PLTR buy qty=54.244151835 price=207.312671 signal_close=207.43 ack_s=0.392006 sent_to_fill_s=None broker_s=2.71997 adverse_bps=-5.656317793955035 id=DPI001-2e3942ce8a19a2af45a04cf393378f7a3bd77ef4
+21:55:19 NAV 100061.81 | cash 33998.81 | positions 6 | fresh bars 8/8
+21:56:19 NAV 100049.05 | cash 33998.81 | positions 6 | fresh bars 8/8
+21:57:17 NAV 100000.59 | cash 33998.81 | positions 6 | fresh bars 8/8
+21:58:04 End-of-day safety cutoff. Positions remain open.
+
